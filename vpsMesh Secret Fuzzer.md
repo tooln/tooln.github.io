@@ -32,3 +32,8 @@ sed -E $'s/\x1B\\[[0-9;]*[[:alpha:]]//g' nuclei.txt | awk '{for(i=1;i<=NF;i++) i
 ```
 tmux new-session -d -s vpsMesh_V2secretFuzzer "./run.sh"
 ```
+
+### Count Bugs based on Name:
+```
+sed -E 's/\x1B\[[0-9;]*[[:alpha:]]//g' output.txt | grep -oE '^\[[^]]+\]' | tr -d '[]' | sort | uniq -c | sort -rn
+```
