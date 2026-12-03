@@ -46,3 +46,11 @@ go install -v github.com/tomnomnom/assetfinder@latest
 ```
 for tool in amass assetfinder crt.sh findomain subfinder; do command -v "$tool" >/dev/null 2>&1 && echo "[INSTALLED] $tool" || echo "[MISSING] $tool"; done
 ```
+```
+tmux attach -t SUBEnumCycleAmassA
+tmux attach -t SUBEnumCycleAmassP
+tmux attach -t SUBEnumCycleAssetfinder
+tmux attach -t SUBEnumCycleCrtsh
+tmux attach -t SUBEnumCycleFindomain
+tmux attach -t SUBEnumCycleSubfinder
+```
