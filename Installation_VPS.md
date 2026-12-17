@@ -1,28 +1,13 @@
-# VPS Reboot Command:
-```
-sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt clean && sudo journalctl --vacuum-time=3d && sudo reboot
-```
+## VPS Reboot Command:
+
 ```
 sudo apt update --fix-missing && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt clean && sudo journalctl --vacuum-time=3d && sudo reboot
 ```
 
-# Necessary Tools:
-#### Onliner:
+## Necessary Tools:
+
 ```
 sudo apt update && sudo apt upgrade -y && sudo apt install -y ripgrep build-essential parallel pkg-config cmake gcc g++ make python3 python3-pip python3-venv git curl wget unzip zip tar xz-utils p7zip-full net-tools dnsutils iputils-ping traceroute whois nmap htop iftop iotop lsof tree fail2ban unattended-upgrades tmux screen jq socat moreutils toilet lolcat bc libcurl4-openssl-dev libssl-dev zlib1g-dev
-```
-```
-sudo apt update && sudo apt upgrade -y && sudo apt install -y \
-ripgrep build-essential parallel pkg-config cmake gcc g++ make \
-python3 python3-pip python3-venv \
-git curl wget \
-unzip zip tar xz-utils p7zip-full \
-net-tools dnsutils iputils-ping traceroute whois nmap \
-htop iftop iotop lsof tree \
-fail2ban unattended-upgrades \
-tmux screen jq socat moreutils \
-toilet lolcat bc net-tools \
-libcurl4-openssl-dev libssl-dev zlib1g-dev
 ```
 ```
 curl -fsSL -o zsh.sh https://raw.githubusercontent.com/tooln/tooln.github.io/refs/heads/main/scripts/zsh.sh && chmod +x zsh.sh && ./zsh.sh
