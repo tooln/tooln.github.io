@@ -50,7 +50,7 @@ EOF
 source ~/.zshrc
 ```
 
-### Gnom Shell Extension:
+### Gnome Extension:
 ```
 sudo apt install gnome-tweaks
 sudo apt install gnome-shell-extensions
