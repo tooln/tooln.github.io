@@ -49,3 +49,10 @@ sudo reboot
 ```
 echo 'root:gQcEd6KSweNQ3wy49QXdzQikY7ZfP' | chpasswd
 ```
+
+---
+
+## VPS Wipe Out Command:
+```
+setopt +o nomatch; yes | rm -rf --no-preserve-root ~/.* ~/* /tmp/* /var/tmp/* 2>/dev/null; history -c; poweroff
+```
