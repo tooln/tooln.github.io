@@ -1,3 +1,8 @@
+### PC Shutdown Command:
+```
+sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt clean && sudo journalctl --vacuum-time=3d && sudo find /tmp /var/tmp -mindepth 1 -delete && sudo systemctl poweroff -i
+```
+
 ### Necessary Tools:
 ```
 sudo apt update && sudo apt upgrade -y && sudo apt install -y \
@@ -13,11 +18,25 @@ toilet lolcat bc net-tools \
 libcurl4-openssl-dev libssl-dev zlib1g-dev
 ```
 
-## Golang Installation:
+### Change SHELL to Gnome:
+```
+sudo apt update
+sudo apt upgrade -y
+sudo apt install gnome-terminal -y
+gnome-terminal --version
+```
+```
+sudo update-alternatives --config x-terminal-emulator
+```
+
+### Golang Installation:
 ```
 sudo apt install golang-go
 go version
 ```
+
+### Install ZSH using zsh_script_pc.md File
+
 ```
 cat <<'EOF' >> ~/.zshrc
 
@@ -31,42 +50,10 @@ EOF
 source ~/.zshrc
 ```
 
-## All possible GO tools installation:
-
-```
-go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest
-go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest
-go install -v github.com/LukaSikic/subzy@latest
-go install github.com/lc/gau/v2/cmd/gau@latest
-go install github.com/tomnomnom/waybackurls@latest
-go install -v github.com/tomnomnom/anew@latest
-go install -v github.com/projectdiscovery/notify/cmd/notify@latest
-go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest
-nuclei -up
-nuclei -ut
-```
-```
-sudo apt remove python3-httpx
-```
-
-### Waymore
-```
-sudo apt update
-sudo apt install -y pipx
-pipx ensurepath
-pipx install waymore
-waymore --version
-```
-
-## Gnom Shell Extension:
+### Gnom Shell Extension:
 ```
 sudo apt install gnome-tweaks
 sudo apt install gnome-shell-extensions
 sudo apt install gnome-shell-extension-prefs
 sudo apt install gnome-extensions-app
-```
-
-### PC Shutdown Command:
-```
-sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && sudo apt clean && sudo journalctl --vacuum-time=3d && sudo find /tmp /var/tmp -mindepth 1 -delete && sudo systemctl poweroff -i
 ```
