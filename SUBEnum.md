@@ -47,6 +47,7 @@ go install -v github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest
 sudo apt install sublist3r -y
 snap install amass
 go install -v github.com/tomnomnom/assetfinder@latest
+go install -v github.com/projectdiscovery/chaos-client/cmd/chaos@latest
 ```
 ```
 for tool in amass chaos assetfinder crt.sh findomain subfinder; do command -v "$tool" >/dev/null 2>&1 && echo "[INSTALLED] $tool" || echo "[MISSING] $tool"; done
@@ -58,4 +59,10 @@ tmux attach -t SUBEnumCycleAssetfinder
 tmux attach -t SUBEnumCycleCrtsh
 tmux attach -t SUBEnumCycleFindomain
 tmux attach -t SUBEnumCycleSubfinder
+```
+```
+export PDCP_API_KEY=xxxxx
+```
+```
+fabe6c8b-0b96-4b9e-9943-2338c7388231
 ```
